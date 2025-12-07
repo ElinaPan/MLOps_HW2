@@ -1,0 +1,28 @@
+# виртуальные окружения
+venv/
+.env/
+MLOps/
+
+# кэш и мусор
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# git
+.git
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# архивы и прочее
+*.zip
+*.tar
+*.tar.gz
